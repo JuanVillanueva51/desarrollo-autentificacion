@@ -11,7 +11,7 @@ import jakarta.enterprise.context.SessionScoped;
 import jakarta.faces.application.FacesMessage;
 import jakarta.faces.context.FacesContext;
 import jakarta.inject.Named;
-import mx.avanti.entidad.Usuario;
+import mx.desarrollo.entity.Usuario;
 
 import java.io.IOException;
 import java.io.Serializable;
